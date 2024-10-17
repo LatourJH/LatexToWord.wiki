@@ -23,3 +23,8 @@ The system reads LaTeX Equations from a Word document, sends them to a Python sc
    You can install them using:
    ```bash
    `pip install pylatexenc python-docx`
+2. **Install VBA Macro**:
+
+Open your Word document.
+Navigate to Developer > Visual Basic.
+Copy the provided VBA code from this repository and paste it into the ThisDocument section in the Visual Basic Editor.
